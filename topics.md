@@ -107,7 +107,7 @@
 
 ## bootstrap 
 
-- [ikhsan3adi/absensi-sekolah-qr-code](https://github.com/ikhsan3adi/absensi-sekolah-qr-code) - Sistem absensi sekolah berbasis QR Code dengan multi-role, manajemen hari libur, notifikasi WhatsApp, serta fitur-fitur lainnya.
+- [ikhsan3adi/absensi-sekolah-qr-code](https://github.com/ikhsan3adi/absensi-sekolah-qr-code) - Sistem absensi sekolah berbasis QR Code dengan multi-role, manajemen hari libur/kerja, pengajuan izin, notifikasi WhatsApp, backup/restore, serta fitur-fitur lainnya.
 
 ## bot 
 
@@ -337,7 +337,7 @@
 
 ## php 
 
-- [ikhsan3adi/absensi-sekolah-qr-code](https://github.com/ikhsan3adi/absensi-sekolah-qr-code) - Sistem absensi sekolah berbasis QR Code dengan multi-role, manajemen hari libur, notifikasi WhatsApp, serta fitur-fitur lainnya.
+- [ikhsan3adi/absensi-sekolah-qr-code](https://github.com/ikhsan3adi/absensi-sekolah-qr-code) - Sistem absensi sekolah berbasis QR Code dengan multi-role, manajemen hari libur/kerja, pengajuan izin, notifikasi WhatsApp, backup/restore, serta fitur-fitur lainnya.
 - [DenverCoder1/github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) - 🔥 Stay motivated and show off your contribution streak! 🌟 Display your total contributions, current streak, and longest streak on your GitHub profile README
 - [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) - Open Source PHP Framework (originally from EllisLab)
 - [orhanerday/open-ai](https://github.com/orhanerday/open-ai) - A community-driven PHP SDK for OpenAI.
