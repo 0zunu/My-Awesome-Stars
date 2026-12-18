@@ -107,6 +107,7 @@
 - [AnandChowdhary/life](https://github.com/AnandChowdhary/life) - 🧬 All life data — location, health, work, play, and more — open sourced
 - [0zunu/github-profile-views-counter](https://github.com/0zunu/github-profile-views-counter) - 🚀 Set up this GitHub profile views counter for your profile that does not require any services to record profile views
 - [0zunu/My-Awesome-Stars](https://github.com/0zunu/My-Awesome-Stars) - 🌟 My Awesome List. List of repositories starred by 0zunu.
+- [datacamp/datacamp-light](https://github.com/datacamp/datacamp-light) - Convert any blog or website to an interactive learning platform for data science
 - [0zunu/0zunu](https://github.com/0zunu/0zunu) - :shipit: A Magic Readme 🌟🧙‍♀️
 
 ## PHP 
@@ -170,7 +171,6 @@
 - [vitejs/vite](https://github.com/vitejs/vite) - Next generation frontend tooling. It's fast!
 - [AnandChowdhary/location](https://github.com/AnandChowdhary/location) - 📍 Tracking my location in real time for over 10 years in this repo
 - [privatenumber/tsx](https://github.com/privatenumber/tsx) - ⚡️ TypeScript Execute | The easiest way to run TypeScript in Node.js
-- [datacamp/datacamp-light](https://github.com/datacamp/datacamp-light) - Convert any blog or website to an interactive learning platform for data science
 
 
 ## License
