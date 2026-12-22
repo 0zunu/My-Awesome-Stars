@@ -67,6 +67,7 @@
 - [rest-api](#rest-api)
 - [serverless](#serverless)
 - [skills](#skills)
+- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [symfony](#symfony)
 - [termux](#termux)
@@ -401,6 +402,10 @@
 ## skills 
 
 - [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) - A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 e
+
+## static-site-generator 
+
+- [gohugoio/hugo](https://github.com/gohugoio/hugo) - The world’s fastest framework for building websites.
 
 ## statistics 
 
